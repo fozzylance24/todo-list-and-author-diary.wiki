@@ -2,5 +2,5 @@
 
 Prototype for a student project of a to-do list and authors' diary app.
 
-HTML CSS VANILA JS
+#HTML CSS VANILA JS
 
